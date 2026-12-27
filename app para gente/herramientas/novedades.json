@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.2.6",
+    "fecha": "2026-12-27",
+    "cambios": [
+      "Primera versión para la gente, con cuenta y resultados a cero.",
+      "Avisa antes de enviar una captura a Claude.",
+      "Pide permiso antes de abrir enlaces de otras webs en tu navegador."
+    ]
+  }
+]

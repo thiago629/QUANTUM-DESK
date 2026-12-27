@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+@theme {
+  --color-bg: #090b10; --color-panel: #10141d; --color-raise: #171d2a; --color-line: #1e2636; --color-txt: #e6ebf5; --color-dim: #94a0b8;
+  --color-up: #00e5a0; --color-down: #ff4d6d; --color-ai: #38bdf8; --color-warn: #ffb020; --color-vio: #b57bff;
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif; --font-mono: 'Cascadia Mono', Consolas, 'SF Mono', monospace;
+}
+html, body, #root { height: 100%; }
+body { background: var(--color-bg); color: var(--color-txt); font-size: 13px; overflow: hidden; user-select: none; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+button { cursor: pointer; } button:disabled { opacity: 0.45; cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--color-ai); outline-offset: 1px; }
+input, select, textarea { background: var(--color-bg); border: 1px solid var(--color-line); border-radius: 6px; padding: 5px 8px; color: var(--color-txt); min-width: 0; }
+input[type='checkbox'] { accent-color: var(--color-ai); }
+::-webkit-scrollbar { width: 9px; height: 9px; } ::-webkit-scrollbar-thumb { background: #2a3448; border-radius: 5px; }
+.sel { user-select: text; }
+.pulse { stroke-dasharray: 16 150; animation: run 2.4s linear infinite; }
+@keyframes run { from { stroke-dashoffset: 166; } to { stroke-dashoffset: 0; } }
+.spin { animation: spin 5s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.glow { animation: glow 1.4s ease-in-out infinite alternate; }
+@keyframes glow { from { opacity: 0.35; } to { opacity: 1; } }
+.floaty { animation: floaty 4s ease-in-out infinite alternate; }
+@keyframes floaty { from { transform: translateY(0); } to { transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) { .pulse, .spin, .glow, .floaty { animation: none; } }

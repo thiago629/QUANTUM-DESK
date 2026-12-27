@@ -1,0 +1,14 @@
+# Edición para la gente: mismo programa, con nombre, identificador y perfil propios (no pisa la tuya).
+extends: electron-builder.yml
+appId: io.github.quantumdesk.community
+productName: Quantum Desk Community
+extraMetadata: { name: quantum-desk-community, productName: Quantum Desk Community }
+win:
+  target: [{ target: nsis, arch: [x64] }]
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Quantum Desk Community
+  artifactName: QuantumDesk-Community-Setup-${version}.${ext}

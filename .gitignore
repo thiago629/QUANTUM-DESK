@@ -1,0 +1,18 @@
+node_modules/
+out/
+release/
+*.exe
+# Indicador propio de TradingView y notas internas: no se publican
+pine/
+replica/
+.claude/launch.json
+app para gente/versiones-anteriores/
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+# Directorio de proveedores de IA: solo consulta local, no se redistribuye
+skills/awesome-freellm-apis/

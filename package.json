@@ -1,0 +1,56 @@
+{
+  "name": "quantum-desk",
+  "productName": "Quantum Desk",
+  "version": "0.2.6",
+  "description": "Terminal de trading local, open-source y sin coste de datos: 11 robots deterministas, backtesting y Binance Testnet.",
+  "author": "Quantum Desk contributors",
+  "license": "MIT",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "postinstall": "node node_modules/electron/install.js",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "build:win": "electron-vite build && electron-builder --win --publish never",
+    "build:mac": "electron-vite build && electron-builder --mac --publish never",
+    "build:linux": "electron-vite build && electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "eslint": "^9.39.5",
+    "framer-motion": "^15.0.3",
+    "lightweight-charts": "^5.4.0",
+    "lucide-react": "^1.96.0",
+    "monaco-editor": "^0.58.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "dompurify": "^3.5.2",
+    "tar": "^8.2.2",
+    "@electron/universal": {
+      "minimatch": "^11.0.28"
+    },
+    "app-builder-lib": {
+      "semver": "7.8.6",
+      "minimatch": "^11.0.28"
+    }
+  }
+}

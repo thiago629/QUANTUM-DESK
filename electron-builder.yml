@@ -1,0 +1,32 @@
+appId: io.github.quantumdesk.app
+productName: Quantum Desk
+copyright: MIT, Quantum Desk contributors
+directories: { output: release, buildResources: build }
+files: ['out/**', 'package.json', '!**/*.map']
+extraResources:
+  - from: skills
+    to: skills
+    filter: ['day-trader-skill/**', 'replica-skill/**', 'SOURCES.md', '!**/.git/**', '!**/tests/**', '!**/__pycache__/**', '!**/.env*', '!**/*.local*', '!**/.gitignore', '!**/config.json', '!**/targets.json', '!**/alerts.json', '!**/metrics.json']
+npmRebuild: false
+# Cierra las puertas traseras de Electron: modo Node, depurador y código fuera del paquete verificado.
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  enableCookieEncryption: true
+  grantFileProtocolExtraPrivileges: false
+win:
+  target: [{ target: nsis, arch: [x64] }, { target: portable, arch: [x64] }]
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Quantum Desk
+  artifactName: QuantumDesk-Setup-${version}.${ext}
+portable:
+  artifactName: QuantumDesk-Portable-${version}.${ext}
+mac: { target: [dmg], category: public.app-category.finance, artifactName: 'QuantumDesk-${version}-${arch}.${ext}' }
+linux: { target: [AppImage], category: Office, artifactName: 'QuantumDesk-${version}.${ext}' }

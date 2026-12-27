@@ -1,0 +1,11 @@
+APP PARA GENTE
+
+PUBLICAR-ACTUALIZACION.cmd   Doble clic cuando cambies el programa. Pregunta qué ha cambiado, pasa las
+                             pruebas, te enseña qué se hará público y espera tu SÍ. Después GitHub crea
+                             el instalador y Vercel actualiza la web. Tarda unos 15 minutos.
+web\                         La página web. index.html se genera solo: los textos se cambian en
+                             herramientas\plantilla.html
+herramientas\                novedades.json (textos de cambios) y config.json (repositorio, dirección de
+                             la web y código de Google Search Console).
+
+El repositorio es PÚBLICO: no guardes claves ni datos personales en la carpeta del proyecto.
