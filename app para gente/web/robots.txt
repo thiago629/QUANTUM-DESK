@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quantum-desk-app.vercel.app/sitemap.xml
